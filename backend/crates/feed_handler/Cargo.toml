@@ -1,0 +1,21 @@
+[package]
+name = "feed_handler"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sqlx = { workspace = true }
+rust_decimal = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+dotenvy = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+redis = { workspace = true }
+common = { path = "../common" }
+rand = "0.8"
+tokio-tungstenite = { workspace = true }
+futures-util = { workspace = true }
